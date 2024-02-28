@@ -2,7 +2,7 @@
 
 ![](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/blob/main/Class%20diagram%20SP%201.png?raw=true)
 
-#Context Diagram
+# Context Diagram
 
 ![](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/blob/main/System%20Context%20Diagram%20SP%201.png?raw=true)
 
