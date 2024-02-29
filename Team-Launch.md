@@ -1,8 +1,6 @@
-Team Launch Report
+# TEAM TINY CODERS
 
-TEAM TINY CODERS
-
-Motto: Collaborate, Innovate, Elevate
+**Motto: Collaborate, Innovate, Elevate**
 
 Winter 2024 - 14th February 2024
 
