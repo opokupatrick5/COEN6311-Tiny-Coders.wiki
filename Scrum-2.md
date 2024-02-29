@@ -40,62 +40,8 @@ Naoreen Chowdhury
 
 Updates from Last Week:
 
-Patrick Opoku:
-
-Worked on connecting back-end and front-end systems.
-
-Completed the task with a final status of 100%.
-
-Kiarash:
-
-Completed backend coding for user account login/logout functionalities.
-
-Achieved 90% completion.
-
-Naoreen:
-
-Completed front-end coding for account management and UI module.
-
-Reached 95% completion.
-
-Pinak:
-
-Completed the design of system context diagram and case diagram.
-
-Successfully implemented a secure encryption algorithm.
-
-Achieved 100% completion.
-
-Tarokh:
-
-Completed designing a class diagram for Epic 6.
-
-Successfully developed backend logic for storing user account information.
-
-Achieved 100% completion.
-
-Plans for Today:
-
-Patrick Opoku:
-
-Conduct a final review and prepare for the sprint review meeting.
-
-Kiarash:
-
-Address any last-minute issues related to backend coding.
-
-Naoreen:
-
-Perform final testing on the front-end code and ensure a smooth user interface.
-
-Pinak:
-
-Assist with any final documentation or provide insights for the sprint review.
-
-Tarokh:
-
-Review front-end ideas for the home page and make any necessary adjustments.
-
-Obstacles/Blockers:
-
-Confirm if any team member is facing obstacles or blockers that need immediate attention.
+![image](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/assets/7349318/006aef69-dd5a-429e-8d63-b913433b9345)
+![image](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/assets/7349318/9d3aea6e-786a-4266-ba2a-76c0d175ec50)
+![image](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/assets/7349318/ef5b2235-492c-451d-b1c2-99893e8d7413)
+![image](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/assets/7349318/53f3285d-c52c-4f6e-8a2e-81bc7912bece)
+![image](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/assets/7349318/0699c5b9-7752-408c-a051-41e324ea7699)
