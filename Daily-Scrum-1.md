@@ -49,13 +49,6 @@ The team discussed the use of communication channels (Jira, email) and agreed to
 ![image](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/assets/7349318/52ee33c0-a6c3-41e9-afbf-a9125dc64968)
 
 
-Action Items:
-[Team Member 1]: Start working on creating the class for representing travel packages.
-[Team Member 2]: Begin implementing functionality for browsing and searching available packages.
-[Team Member 3]: Work on creating classes for flights, hotels, and activities.
-[Team Member 4]: Collaborate with [Team Member 1] on integrating package creation functionality.
-[Team Member 5]: Research and propose solutions for potential challenges in package modification.
-
 Next Meeting: The next Scrum meeting is scheduled for February 14, 2024, 5:00 pm, where the team will provide updates on their progress and address any impediments.
 
 End of Meeting.
