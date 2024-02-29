@@ -6,7 +6,7 @@ Winter 2024 - 14th February 2024
 
 Based on everyone’s skills and qualities, the volunteered roles by each team member were as follows.
 
-![image](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/assets/7349318/110ec474-5add-41ff-8b99-a8b61eb35fef)
+![image](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/assets/7349318/660f9860-39df-4ba8-965c-5d21ac337960)
 
 ![image](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/assets/7349318/4dd401bf-662d-4318-bef3-9233bb8a6ad8)
 
