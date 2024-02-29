@@ -14,15 +14,21 @@ Based on everyone’s skills and qualities, the volunteered roles by each team m
 
 ![image](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/assets/7349318/ef0315c1-afd9-42d1-b588-783ae5d36a63)
 
-5. Tools
+### 5. Tools
+
 Links to:
-Github repository for the project - 
+
+**GitHub repository for the project -** 
+
 https://github.com/opokupatrick5/COEN6311-Tiny-Coders
-JIRA for the project - https://travlapp.atlassian.net/jira/software/projects/TAPP/boards/1/timeline
+
+**JIRA for the project -**
+
+https://travlapp.atlassian.net/jira/software/projects/TAPP/boards/1/timeline
 
 The detailed tasks and responsibilities of each role is mentioned below.
 
-Scrum Master Responsibilities
+### Scrum Master Responsibilities
 
 The SCRUM Master is the team leader and has responsibilities for planning and helping the developers follow the process.
 
@@ -54,7 +60,7 @@ Are dependencies within the team and with other related groups known, properly p
 
 Are there any other planning issues that the team should be aware of?
 
-Design Manager Responsibilities
+### Design Manager Responsibilities
 
 The design manager is responsible for the quality of the team’s design work. He or she should track the design work and ensure that all appropriate design standards are being met and that the designs are properly recorded. The design manager may be able to get help from other team members, but it is generally not practical for this role to get assistance from outside the team. Some sample questions the team and team leader might ask the design manager are the following.
 
@@ -78,7 +84,7 @@ Is the design properly documented and maintained?
 
 Are there any other design issues that the team should be aware of?
 
-Implementation Manager Responsibilities
+### Implementation Manager Responsibilities
 
 The implementation manager is responsible for the overall quality of the team’s implementation work. For example, he or she should be concerned with the adequacy of the design being produced during the design phase. The implementation manager is also responsible for any required implementation standards as well as the degree to which these standards are followed. For example, the implementation manager should ensure that the coding and commenting standards are proper and that they are being followed. The team should also clarify whether the implementation or test manager will verify the adequacy of the unit test plans and the completeness of unit testing. Some sample questions the team and team leader might ask the implementation manager are the following.
 
@@ -94,7 +100,7 @@ Are the team members taking advantage of shared and/or reused code where they ca
 
 Are there any other implementation issues that the team should be aware of?
 
-Quality Manager Responsibilities
+### Quality Manager Responsibilities
 
 The quality manager is responsible for the quality of all the testing and test-related work for the project. This includes testing standards, test plans, test procedures, and the degree to which the testing work is done in accordance with the team’s and organization’s plans and standards.
 
@@ -130,7 +136,7 @@ Does the quality of all the components and modules meet the team’s quality gui
 
 Are there any other quality issues that the team should be aware of?
 
-Support Manager Responsibilities
+### Support Manager Responsibilities
 
 The support manager’s job is to ensure that every team member has the proper tools and support and knows how to use these materials correctly. The support manager also makes advance plans for the development environment and establishes and administers the team’s configuration management system. Some sample questions the team and team leader might ask the support manager are the following.
 
