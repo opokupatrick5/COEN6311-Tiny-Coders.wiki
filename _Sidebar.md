@@ -5,8 +5,13 @@
 ### SPRINT 1
 
 [PLANNING](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/wiki/Sprint-1-Planning)
+
 [DESIGN](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/wiki/Product-Report)
+
 [SCRUM 1](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/wiki/Scrum-1)
+
 [SCRUM 2](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/wiki/Scrum-2)
+
 [SPRINT REVIEW](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/wiki/Sprint-1-Review)
+
 [SPRINT RETROSPECTIVE](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/wiki/Sprint-Retrospective)
