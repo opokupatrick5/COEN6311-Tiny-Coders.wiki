@@ -18,5 +18,5 @@
 
 
 ### SPRINT 2
-
+[PLANNING](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/wiki/Sprint-2-Planning)
 [SPRINT RETROSPECTIVE](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/wiki/Sprint-2-Retrospective)
