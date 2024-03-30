@@ -25,4 +25,6 @@
 
 [SCRUM 2](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/wiki/Sprint-2-Scrum-2)
 
+[SPRINT REVIEW](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/wiki/Sprint-2-Review)
+
 [SPRINT RETROSPECTIVE](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/wiki/Sprint-2-Retrospective)
