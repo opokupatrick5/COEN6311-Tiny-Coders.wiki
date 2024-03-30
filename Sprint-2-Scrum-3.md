@@ -1,8 +1,8 @@
-Daily Scrum Meeting - Day 8
+Daily Scrum Meeting 
 
-Date: April 6, 2024
+Date: March 25, 2024
 Time: 9:00 AM
-Location: Virtual (Microsoft Teams)
+Location: Virtual (Google Meet)
 
 Attendees:
 
