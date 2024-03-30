@@ -21,4 +21,6 @@
 
 [PLANNING](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/wiki/Sprint-2-Planning)
 
+[SCRUM 1](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/wiki/Sprint-2-Scrum-1)
+
 [SPRINT RETROSPECTIVE](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/wiki/Sprint-2-Retrospective)
