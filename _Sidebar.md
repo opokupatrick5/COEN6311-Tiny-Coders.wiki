@@ -35,6 +35,8 @@
 
 ### SPRINT 3
 
+[DESIGN](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/wiki/Sprint-3-Designs)
+
 [SCRUM 1](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/wiki/Sprint-2-Scrum-1)`
 
 [SCRUM 2](https://github.com/opokupatrick5/COEN6311-Tiny-Coders/wiki/Sprint-2-Scrum-2)
