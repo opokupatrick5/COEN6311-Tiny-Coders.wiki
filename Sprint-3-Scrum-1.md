@@ -8,6 +8,7 @@ Naoreen Chowdhury
 Patrick Opoku
 Pinak Saha
 Tarokh Shariat Ahmadi
+
 Agenda:
 
 Progress Updates: Each team member will provide an update on their progress since the last meeting.
